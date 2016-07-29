@@ -1,2 +1,2 @@
-#Welcome to the GrupoRuby.github.io wiki!
+Welcome to the GrupoRuby.github.io wiki!
 ``````
